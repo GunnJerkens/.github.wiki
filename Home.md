@@ -7,7 +7,7 @@
 ## servers
 | Name | Host | Location | IP | Usage | Type | Uptime | Updated / What |
 |------|------|----------|----|-------|------|--------|----------------|
-| [calvino(.gitlab)](servers-calvino) | digital ocean | nyc2 | 162.243.2.131 | services | vps | [View](https://uptimerobot.com/dashboard.php#776005421) | <td width="150px">1/25/24 apt-get, gitlab ce 16.8.1</td> |
+| [calvino(.gitlab)](servers-calvino) | digital ocean | nyc2 | 162.243.2.131 | services | vps | [View](https://uptimerobot.com/dashboard.php#776005421) | 1/25/24 apt-get, gitlab ce 16.8.1 |
 | [capote(.gjforms.com)](servers-capote) | digital ocean | nyc1 | 174.138.124.53 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#776757499) | 11/4/19 apt-get, ubuntu 14.04, PHP 5.5.9 (updating to 7.2 will break [floorplans](https://floorplans.gunnjerkens.com)), mysql 5.6, phpMyAdmin 4.8.5 |
 | [hemingway](servers-hemingway) | digital ocean | sfo2 | 165.227.240.248 | staging | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776005420) | 7/22 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
 | [hugo](servers-hugo) | digital ocean | sfo1 | 138.68.200.241 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776005420) | 7/22 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
