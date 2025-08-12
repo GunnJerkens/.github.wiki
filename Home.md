@@ -64,7 +64,7 @@
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | Privacy | Hubspot | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
-| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.4.3 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
+| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.2 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.5.4 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 |  |  | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.1 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.5.4 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
