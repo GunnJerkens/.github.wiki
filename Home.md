@@ -67,7 +67,7 @@
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.2 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.2 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 |  |  | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.1 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
-| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.5.4 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
+| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.5.4 | Classic | <http://staging.boulevarddublin.com> |  |  |  | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.6.1 | Classic | <https://capstone.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Dahn Capital Investment | martin | <https://dahnci.com> | 6.4.3 | Classic | <http://dahn.gjstage.com> | 1/19/24 |  |  | Uptime Robot | LE |
