@@ -69,7 +69,7 @@
 | Bedford | leonard | <https://livebedford.com> | 6.8.1 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.8.2 | Classic | <http://staging.boulevarddublin.com> |  |  |  | Uptime Robot | LE |
-| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.6.1 | Classic | <https://capstone.gjstage.com> |  |  |  | Uptime Robot | LE |
+| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Dahn Capital Investment | martin | <https://dahnci.com> | 6.4.3 | Classic | <http://dahn.gjstage.com> | 1/19/24 |  |  | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.5.5 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.3.2 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  |  | Uptime Robot | LE |
