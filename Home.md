@@ -73,7 +73,7 @@
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.8.2 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  |  | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.8.2 | Classic | <https://ecco.gjstage.com> |  |  |  | Uptime Robot | LE |
-| Ellis | hugo | <https://ellistracy.com> | 6.3.2 | Classic | <http://ellis-wp.gjstage.com> |  |  |  | Uptime Robot | LE |
+| Ellis | hugo | <https://ellistracy.com> | 6.8.2 | Classic | <http://ellis-wp.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.4.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.6.1 | Classic | <http://francisranch.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.3.2 | Gutenberg | <http://staging.gunnjerkens.com> |  |  |  | Uptime Robot | LE |
