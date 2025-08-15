@@ -77,7 +77,7 @@
 | Foremost | leonard | <https://foremostcompanies.com> | 6.8.2 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.2 | Classic | <http://francisranch.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.8.2 | Gutenberg | <http://staging.gunnjerkens.com> |  |  |  | Uptime Robot | LE |
-| Harvest | wilde | <https://harvestatlimoneira.com/> | 6.4.2 | Classic | <http://harvest.gjstage.com> |  |  |  | Uptime Robot | LE |
+| Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.8.2 | Classic | <http://harvest.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.4.1 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars in php.ini - /etc/php/7.4/apache2 |  |  | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.1.1 | Classic | <http://integral.gjstage.com> |  |  |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.3.2 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
