@@ -93,7 +93,7 @@
 | San Juan Oaks | leonard | <https://sanjuanoaks.com> | 6.3.1 | Classic | <http://sanjuanoaks.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Shady Trails | wilde | <https://shadytrails.com/> | 6.2.2 | Classic | <https://shadytrails.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Sommers Bend | wilde | <https://sommersbend.com> | 6.3.2 | Classic | <http://sommers-bend.gjstage.com> |  |  |  | Uptime Robot | LE |
-| Stratham Group | wilde | <https://strathamgroup.com> | 6.1.1 | Classic |  |  |  |  | Uptime Robot | LE |
+| Stratham Group | wilde | <https://strathamgroup.com> | 6.8.2 | Classic |  |  |  |  | Uptime Robot | LE |
 | Terramor | martin | <https://terramor.com> | 6.7.1 | Classic | <http://staging.terramor.com> |  |  |  | Uptime Robot | LE |
 | The Altan | wilde | <https://thealtan.com/> | 6.3.2 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
 | The Arboretum | wilde | <https://thearboretumliving.com/> | 6.3.1 | Classic | <http://arboretum.gjstage.com> |  |  |  | Uptime Robot | LE |
