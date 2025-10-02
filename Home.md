@@ -90,7 +90,6 @@
 | Playa Vista | wilde | <https://playavista.com> | 6.3.2 | Classic | <http://playavista.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Ponderosa Homes | leonard | <https://www.ponderosahomes.com> | 6.4.3 | Classic | <http://ponderosa.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Renaissance | martin | <https://renaissanceatrialto.com/> | 6.8.2 | Classic | <http://renaissance.gjstage.com>. |  |  |  | Uptime Robot | LE |
-
 | RiverSound | martin | <https://riversoundnapa.com> | 6.4.1 | Classic | <http://riversound.gjstage.com> |  |  |  | Uptime Robot | LE |
 | San Juan Oaks | leonard | <https://sanjuanoaks.com> | 6.3.1 | Classic | <http://sanjuanoaks.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Shady Trails | wilde | <https://shadytrails.com/> | 6.2.2 | Classic | <https://shadytrails.gjstage.com> |  |  |  | Uptime Robot | LE |
