@@ -81,10 +81,9 @@
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.8.2 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars in php.ini - /etc/php/7.4/apache2 |  |  | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.8.2 | Classic | <http://integral.gjstage.com> |  |  |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.8.2 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
-| Liberty | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  |  |  | Uptime Robot | LE |
-| Live University District | leonard | <https://liveuniversitydistrict.com> | 6.3.2 | Classic |  |  |  |  | Uptime Robot | LE |
+| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Marina Station | martin | <https://livemarinastation.com/> | 6.6.2 | Classic | <http://marinastation.gjstage.com/> |  |  |  | Uptime Robot | LE |
-| Nana Kai | martin | <https://nanakai.com> | 6.4.3 | Classic | <http://nanakai.gjstage.com/> |  |  |  | Uptime Robot | LE |
+| Mountain House | leonard | <https://mountainhouseliving.com> | 6.8.1 | Classic | <http://mountainhouseliving.gjstage.com/> |  |  |  | Uptime Robot | LE |
 | Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.6.2 | Classic | <http://parkplace.gjstage.com/> |  |  |  | Uptime Robot | LE |
 | Playa Link | leonard | <https://playalink.playavista.com> | 6.3 | Classic | <http://playalink.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Playa Vista | wilde | <https://playavista.com> | 6.3.2 | Classic | <http://playavista.gjstage.com> |  |  |  | Uptime Robot | LE |
