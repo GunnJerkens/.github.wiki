@@ -66,7 +66,7 @@
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.3 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.3 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 |  |  | Uptime Robot | LE |
-| Bedford | leonard | <https://livebedford.com> | 6.8.1 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
+| Bedford | leonard | <https://livebedford.com> | 6.8.3 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.8.2 | Classic | <http://staging.boulevarddublin.com> |  |  |  | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  |  |  | Uptime Robot | LE |
