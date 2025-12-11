@@ -64,8 +64,8 @@
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | Privacy | Hubspot | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
-| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.2 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
-| Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.2 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 |  |  | Uptime Robot | LE |
+| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.3 | Classic | <http://altair.gjstage.com> | 1/11/23 |  |  | Uptime Robot | LE |
+| Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.3 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 |  |  | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.1 | Classic | <http://bedford.gjstage.com> | |  |  | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.8.2 | Classic | <http://staging.boulevarddublin.com> |  |  |  | Uptime Robot | LE |
@@ -75,7 +75,7 @@
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.8.2 | Classic | <https://ecco.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.8.2 | Classic | <http://ellis.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.8.2 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
-| Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.2 | Classic | <http://francisranch.gjstage.com> |  |  |  | Uptime Robot | LE |
+| Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.3 | Classic | <http://francisranch.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.8.2 | Gutenberg | <http://staging.gunnjerkens.com> |  |  |  | Uptime Robot | LE |
 | Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.8.2 | Classic | <http://harvest.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.8.2 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars in php.ini - /etc/php/7.4/apache2 |  |  | Uptime Robot | LE |
