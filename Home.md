@@ -1,3 +1,6 @@
+## wiki
+(https://github.com/GunnJerkens/wiki/tree/main)
+
 ## apps
 | Name | Server | URL | Documentation | Uptime |
 |------|--------|-----|---------------|--------|
