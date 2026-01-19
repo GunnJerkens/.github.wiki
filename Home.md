@@ -72,7 +72,7 @@
 | Bedford | leonard | <https://livebedford.com> | 6.8.3 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.8.2 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
-| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  |  | Lasso | Uptime Robot | LE |
+| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.8.2 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.8.2 | Classic | <https://ecco.gjstage.com> |  |  | Lasso | Uptime Robot | LE |
