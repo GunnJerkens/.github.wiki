@@ -81,7 +81,7 @@
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.3 | Classic | <http://francisranch.gjstage.com> |  | Dec 2025 | Klaviyo | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.8.2 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.8.2 | Classic | <http://harvest.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
-| Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.8.3 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm |  | HubSpot | Uptime Robot | LE |
+| Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.1 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Feb 2026  | HubSpot | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.8.2 | Classic | <http://integral.gjstage.com> |  |  |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.8.2 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
 | Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
@@ -103,7 +103,7 @@
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.4.3 | Classic | <http://preserve.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort | wilde | <https://theresortliving.com/> | 6.4.3 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Strand | salinger | <https://thestrandmarin.com> *Redirects to Trumark | 5.9.1 | Classic |  |  |  |  | Uptime Robot | LE |
-| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Jan 2026 | HubSpot | Uptime Robot | LE |
+| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Homeowner Events | leonard | <https://events.tracyhillslife.com> | 6.1.1 | Classic | <http://tracy-hills-homeowners.gjstage.com> |  |  |  | Uptime Robot | LE |
 | TruLove | hemingway | Not live yet | 5.4.1 | Classic | <http://trulove.gjstage.com> |  |  |  |  |  |
 
