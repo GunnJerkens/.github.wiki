@@ -75,7 +75,7 @@
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.8.2 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| ECCO Homes | martin | <https://eccohomesaz.com> | 6.8.2 | Classic | <https://ecco.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
+| ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.8.3 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.8.2 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.3 | Classic | <http://francisranch.gjstage.com> |  | Dec 2025 | Klaviyo | Uptime Robot | LE |
@@ -103,7 +103,7 @@
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.4.3 | Classic | <http://preserve.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort | wilde | <https://theresortliving.com/> | 6.4.3 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Strand | salinger | <https://thestrandmarin.com> *Redirects to Trumark | 5.9.1 | Classic |  |  |  |  | Uptime Robot | LE |
-| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.5.4 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Jan 2026 | HubSpot | Uptime Robot | LE |
+| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Jan 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Homeowner Events | leonard | <https://events.tracyhillslife.com> | 6.1.1 | Classic | <http://tracy-hills-homeowners.gjstage.com> |  |  |  | Uptime Robot | LE |
 | TruLove | hemingway | Not live yet | 5.4.1 | Classic | <http://trulove.gjstage.com> |  |  |  |  |  |
 
