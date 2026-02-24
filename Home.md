@@ -84,7 +84,7 @@
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.1 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Feb 2026  | HubSpot | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.8.2 | Classic | <http://integral.gjstage.com> |  |  |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.8.2 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
-| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
 | Marina Station | martin | <https://livemarinastation.com/> | 6.6.2 | Classic | <http://marinastation.gjstage.com/> |  |  | Klaviyo | Uptime Robot | LE |
 | Mountain House | leonard | <https://mountainhouseliving.com> | 6.8.1 | Classic | <http://mountainhouseliving.gjstage.com/> |  |  | Constant Contact | Uptime Robot | LE |
 | Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.6.2 | Classic | <http://parkplace.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
