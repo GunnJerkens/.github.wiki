@@ -110,12 +110,7 @@
 ## wordpress (client hosted)
 | Name | Server | URL | SSH \[port\] | Version | Staging | Cookie | Privacy | Hubspot | Notes | Uptime |
 |------|--------|-----|--------------|---------|---------|--------|---------|---------|-------|--------|
-| Greenscreen | client (Siteground) | <https://greenscreen.com> | u767-ditetnz14g7y@gcam1001.siteground.biz -p 18765 | 5.9.1 |  |  |  |  |  | Uptime Robot |
-| Landsea WP (Custom GJ MAPS!!) | client (AWS) | <https://landseahomes.com> |  | 6.4.3 | <https://staging.landseahomes.com> |  |  |  | [Landsea info](Landsea) | Uptime Robot |
-| Landsea Homes Online Offers | client (AWS) | <https://online-offer.landseahomes.com> | [root@ec2-3-213-66-185.compute-1.amazonaws.com](mailto:root@ec2-3-213-66-185.compute-1.amazonaws.com) | 6.1.1 |  |  |  |  | [Landsea info](Landsea) | Uptime Robot |
 | Pacific Ventures | client | <https://pacv.com> | FTP (in LastPass) | 6.1.1 | <http://pacv.gjstage.com> |  |  |  | Uses a regular WP install. Push only theme folder, plugins and uploads. They update WP and the plugins on their own. | Uptime Robot |
-| We Climb | client | <https://weclimbevs.org> | ncujflyv@104.37.86.15 | 5.5.3 | <http://weclimb.gjstage.com> |  |  |  | Uses a regular WP install. Push only theme folder, plugins and uploads. | Uptime Robot |
-| Winding Creek | client | <https://windingcreekroseville.com> | FTP (in LastPass) | 5.3.2 | <http://staging.windingcreekroseville.com> <http://windingcreek.gjstage.com> |  |  |  | Uses a regular WP install. Push only theme folder, plugins and uploads. They update WP and the plugins on their own. | Uptime Robot |
 
 ## static (client hosted)
 | Name | Server | URL | SSH \[port\] | Staging | Cookie | Privacy | Hubspot | Notes | Uptime |
