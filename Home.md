@@ -68,6 +68,7 @@
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.3 | Classic | <http://altair.gjstage.com> | 1/11/23 | Dec 2025 | HubSpot | Uptime Robot | LE |
+| Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.1 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.3 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.3 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
