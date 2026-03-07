@@ -72,7 +72,7 @@
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.3 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.3 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
-| Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.8.2 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
+| Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.9.1 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.1 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  | WordPress | Uptime Robot | LE |
