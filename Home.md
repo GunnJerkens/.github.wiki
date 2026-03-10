@@ -78,7 +78,7 @@
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.1 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
-| Element Homes | wilde | <https://elementhms.com> | 6.8.3 | Classic | <https://elementhomes.gjstage.com> |  | Feb 2026 | | Uptime Robot | LE |
+| Element Homes | wilde | <https://elementhms.com> | 6.9.1 | Classic | <https://elementhomes.gjstage.com> |  | Mar 2026 | | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.8.3 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.1 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
@@ -98,7 +98,7 @@
 | RiverSound | martin | <https://riversoundnapa.com> | 6.9.1 | Classic | <http://riversound.gjstage.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Shady Trails | wilde | <https://shadytrails.com/> | 6.2.2 | Classic | <https://shadytrails.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | Stratham Group | wilde | <https://strathamgroup.com> | 6.8.2 | Classic |  |  |  |  | Uptime Robot | LE |
-| Terramor | martin | <https://terramor.com> | 6.7.1 | Classic | <http://staging.terramor.com> |  |  | HubSpot | Uptime Robot | LE |
+| Terramor | martin | <https://terramor.com> | 6.9.1 | Classic | <http://staging.terramor.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
 | The Altan | wilde | <https://thealtan.com/> | 6.3.2 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
 | The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.1 | Classic | <http://arboretum.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
 | The Black Door | leonard | <https://www.theblkdoor.com/> | 6.4.3 | Classic |  |  |  |  | Uptime Robot | CF |
