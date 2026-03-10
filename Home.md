@@ -67,35 +67,35 @@
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
-| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.8.3 | Classic | <http://altair.gjstage.com> | 1/11/23 | Dec 2025 | HubSpot | Uptime Robot | LE |
+| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.1 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.1 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.8.3 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Dec 2025 | HubSpot | Uptime Robot | LE |
+| Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.9.1 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Mar 2025 | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.8.3 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.9.1 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.1 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
-| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.8.2 | Classic | <https://capstone.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
+| Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.1 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.8.2 | Classic | <http://danielian-refresh.gjstage.com> | 1/11/23 |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.1 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Jan 2026 | Lasso | Uptime Robot | LE |
+| ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Element Homes | wilde | <https://elementhms.com> | 6.8.3 | Classic | <https://elementhomes.gjstage.com> |  | Feb 2026 | | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.8.3 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
-| Francis Ranch | martin | <https://francisranchdublin.com> | 6.8.3 | Classic | <http://francisranch.gjstage.com> |  | Dec 2025 | Klaviyo | Uptime Robot | LE |
+| Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.1 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.8.2 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.8.2 | Classic | <http://harvest.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
-| Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.1 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Feb 2026  | HubSpot | Uptime Robot | LE |
+| Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.1 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Mar 2026  | HubSpot | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.9.1 | Classic | <http://integral.gjstage.com> |  | Feb 2026 |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.8.2 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
-| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.4.3 | Classic | <http://liberty.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
-| Marina Station | martin | <https://livemarinastation.com/> | 6.6.2 | Classic | <http://marinastation.gjstage.com/> |  |  | Klaviyo | Uptime Robot | LE |
+| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.9.1 | Classic | <http://liberty.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| Marina Station | martin | <https://livemarinastation.com/> | 6.9.1 | Classic | <http://marinastation.gjstage.com/> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Mountain House | leonard | <https://mountainhouseliving.com> | 6.8.1 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.6.2 | Classic | <http://parkplace.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Playa Link | leonard | <https://playalink.playavista.com> | 6.3 | Classic | <http://playalink.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Playa Vista | wilde | <https://playavista.com> | 6.3.2 | Classic | <http://playavista.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Ponderosa Homes | leonard | <https://www.ponderosahomes.com> | 6.4.3 | Classic | <http://ponderosa.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
-| Renaissance | martin | <https://renaissanceatrialto.com/> | 6.8.2 | Classic | <http://renaissance.gjstage.com>. |  |  | Marketo | Uptime Robot | LE |
-| RiverSound | martin | <https://riversoundnapa.com> | 6.4.1 | Classic | <http://riversound.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
+| Renaissance | martin | <https://renaissanceatrialto.com/> | 6.9.1 | Classic | <http://renaissance.gjstage.com>. |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| RiverSound | martin | <https://riversoundnapa.com> | 6.9.1 | Classic | <http://riversound.gjstage.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Shady Trails | wilde | <https://shadytrails.com/> | 6.2.2 | Classic | <https://shadytrails.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | Stratham Group | wilde | <https://strathamgroup.com> | 6.8.2 | Classic |  |  |  |  | Uptime Robot | LE |
 | Terramor | martin | <https://terramor.com> | 6.7.1 | Classic | <http://staging.terramor.com> |  |  | HubSpot | Uptime Robot | LE |
