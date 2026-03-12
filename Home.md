@@ -103,7 +103,7 @@
 | The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.4 | Classic | <http://arboretum.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | The Black Door | leonard | <https://www.theblkdoor.com/> | 6.4.3 | Classic |  |  |  |  | Uptime Robot | CF |
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.4 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
-| The Resort | wilde | <https://theresortliving.com/> | 6.4.3 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| The Resort | wilde | <https://theresortliving.com/> | 6.9.4 | Classic | <http://resort.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.4 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
 | The Strand | salinger | <https://thestrandmarin.com> *Redirects to Trumark | 5.9.1 | Classic |  |  |  |  | Uptime Robot | LE |
 | Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
