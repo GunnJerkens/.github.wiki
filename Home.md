@@ -71,7 +71,7 @@
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.1 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.9.1 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.9.1 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
-| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.8.2 | Classic | <http://bolthouse.gjstage.com> | |  |  | Uptime Robot | LE |
+| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.9.4 | Classic | <http://bolthouse.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.9.1 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.1 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.1 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
