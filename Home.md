@@ -66,19 +66,19 @@
 ## WordPress
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
-| Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.9.4 | Classic | <http://active.gjstage.com> | 1/11/23 | Mar 2026 | GJ Forms | Uptime Robot | LE |
+| Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.9.4 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.1 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.1 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.9.1 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.9.1 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
-| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.9.4 | Classic | <http://bolthouse.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
+| Bolthouse Properties | wilde | <https://bolthouseproperties.com> | 6.9.4 | Classic | <http://bolthouse.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Boulevard Dublin | leonard | <https://boulevarddublin.com> | 6.9.1 | Classic | <http://staging.boulevarddublin.com> |  |  | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.1 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.1 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
-| Danielian | wilde | <https://danielian.com> | 6.9.4 | Classic | <http://danielian-refresh.gjstage.com> |  | Mar 2026 | WordPress | Uptime Robot | LE |
+| Danielian | wilde | <https://danielian.com> | 6.9.4 | Classic | <http://danielian-refresh.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.1 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
-| Element Homes | wilde | <https://elementhms.com> | 6.9.1 | Classic | <https://elementhomes.gjstage.com> |  | Mar 2026 | | Uptime Robot | LE |
+| Element Homes | wilde | <https://elementhms.com> | 6.9.1 | Classic | <https://elementhomes.gjstage.com> |  |  | | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.9.1 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.1 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
@@ -90,20 +90,20 @@
 | Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.9.1 | Classic | <http://liberty.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | Marina Station | martin | <https://livemarinastation.com/> | 6.9.1 | Classic | <http://marinastation.gjstage.com/> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Mountain House | leonard | <https://mountainhouseliving.com> | 6.8.1 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
-| Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.9.4 | Classic | <http://parkplace.gjstage.com/> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.9.4 | Classic | <http://parkplace.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Playa Link | leonard | <https://playalink.playavista.com> | 6.9.1 DON'T UPDATE ACF! | Classic | <http://playalink.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Playa Vista | wilde | <https://playavista.com> | 6.9.4 | Classic | <http://playavista.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
 | Ponderosa Homes | leonard | <https://www.ponderosahomes.com> | 6.9.1 | Classic | <http://ponderosa.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
 | Renaissance | martin | <https://renaissanceatrialto.com/> | 6.9.1 | Classic | <http://renaissance.gjstage.com>. |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | RiverSound | martin | <https://riversoundnapa.com> | 6.9.1 | Classic | <http://riversound.gjstage.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
-| Shady Trails | wilde | <https://shadytrails.com/> | 6.9.4 | Classic | <https://shadytrails.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
-| Stratham Group | wilde | <https://strathamgroup.com> | 6.9.4 | Classic |  |  | Mar 2026 |  | Uptime Robot | LE |
+| Shady Trails | wilde | <https://shadytrails.com/> | 6.9.4 | Classic | <https://shadytrails.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| Stratham Group | wilde | <https://strathamgroup.com> | 6.9.4 | Classic |  |  |  |  | Uptime Robot | LE |
 | Terramor | martin | <https://terramor.com> | 6.9.1 | Classic | <http://staging.terramor.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
-| The Altan | wilde | <https://thealtan.com/> | 6.9.4 | Classic | <http://altan.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
-| The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.4 | Classic | <http://arboretum.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| The Altan | wilde | <https://thealtan.com/> | 6.9.4 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
+| The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.4 | Classic | <http://arboretum.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Black Door | leonard | <https://www.theblkdoor.com/> | 6.9.1 | Classic |  |  | Mar 2026 |  | Uptime Robot | CF |
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.4 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
-| The Resort | wilde | <https://theresortliving.com/> | 6.9.4 | Classic | <http://resort.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| The Resort | wilde | <https://theresortliving.com/> | 6.9.4 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.4 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
 | The Strand | salinger | <https://thestrandmarin.com> *Redirects to Trumark | 5.9.1 | Classic |  |  |  |  | Uptime Robot | LE |
 | Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
