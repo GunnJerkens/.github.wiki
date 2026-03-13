@@ -66,7 +66,7 @@
 ## WordPress
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
-| Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.8.2 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
+| Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.9.4 | Classic | <http://active.gjstage.com> | 1/11/23 | Mar 2026 | GJ Forms | Uptime Robot | LE |
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.1 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.1 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Anacapa Canyon | martin | <https://anacapanewhomes.com> | 6.9.1 | Classic | <http://anacapa.gjstage.com>. | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
