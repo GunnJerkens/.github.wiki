@@ -107,6 +107,8 @@
 | The Strand | salinger | <https://thestrandmarin.com> *Redirects to Trumark | 5.9.1 | Classic |  |  |  |  | Uptime Robot | LE |
 | Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Fire Ready | leonard | <https://tracyhillsfireready.com> | 6.9.1 | Classic | <http://tracyhillsfireready.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
+| Tracy Hills Street Fair | leonard | <https://tracyhillsstreetfair.com> | 6.9.4 | Classic | <http://tracyhillsstreetfair.gjstage.com> |  | Apr 2026 | HubSpot | Uptime Robot | LE |
+
 | Tracy Hills Homeowner Events | leonard | <https://events.tracyhillslife.com> | 6.1.1 | Classic | <http://tracy-hills-homeowners.gjstage.com> |  |  |  | Uptime Robot | LE |
 | TruLove | hemingway | Not live yet | 5.4.1 | Classic | <http://trulove.gjstage.com> |  |  |  |  |  |
 
