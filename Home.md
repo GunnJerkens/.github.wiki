@@ -46,22 +46,14 @@
 ## touchscreens
 | Name | Server | URL | SSH | DB | Uptime | SSL |
 |------|--------|-----|-----|----|--------|-----|
+| Altair | murakami | <https://altair.gjtouchscreen.com/> | gjadmin@murakami | WP | Uptime Robot | CF |
 | Broadway Melrose | murakami | <https://broadway-melrose.gjtouchscreen.com/> | gjadmin@murakami |  | Uptime Robot | CF |
-| Chandler | murakami | <https://chandler.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| Easton | murakami | <https://easton.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| Easton and Southport | murakami | <https://easton-southport.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | Heritage Grove | murakami | <https://heritagegrove.gjtouchscreen.com> | gjadmin@murakami | WP | Uptime Robot | CF |
 | Horizon Lakeside | murakami | <https://horizon-lakeside.gjtouchscreen.com/> | gjadmin@murakami |  | Uptime Robot | CF |
 | Magnolia | murakami | <https://magnolia.gjtouchscreen.com/> | gjadmin@murakami | WP – uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Uptime Robot | CF |
-| Origin | murakami | <https://origin.gjtouchscreen.com> | gjadmin@murakami | Plumage | Uptime Robot | CF |
-| Park Place | murakami | <https://parkplace.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | Rosewood | murakami | <https://rosewood.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| Southport | murakami | <https://southport.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| Sunset Ridge | murakami | <https://sunset-ridge.gjtouchscreen.com> | gjadmin@murakami | Plumage | Uptime Robot | CF |
 | The Landing | murakami | <https://landing.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | The Landing Homefinder | murakami | <https://landing-homefinder.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| The Preserve | murakami | <https://preserve.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
-| The Strand | murakami | <https://strand.gjtouchscreen.com> | gjadmin@murakami | Plumage | Uptime Robot | CF |
 
 ## WordPress
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
