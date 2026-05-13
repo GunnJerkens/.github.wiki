@@ -38,9 +38,6 @@
 | Name | Server | URL | Staging | Cookie | Privacy | Hubspot | Uptime | SSL |
 |------|--------|-----|---------|--------|---------|---------|--------|-----|
 | Brookfield NorCal Referral | hugo | <https://brookfieldnorcalreferral.com/> | gitlab repo: brookfield-norcal-referral |  |  |  | Uptime Robot | LE |
-| Origin RSVP | hugo | <https://rsvp.originmanteca.com/> |  |  |  |  | Uptime Robot | LE |
-| Terramor RSVP | hugo | <https://rsvp.terramor.com/> |  |  |  |  | Uptime Robot | LE |
-| TruFlexLiving | hugo | <https://truflexliving.com/> | <http://truflexliving.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Wagon Wheel | hugo | <https://liveatww.com/> |  |  |  |  | Uptime Robot | LE |
 
 ## touchscreens
