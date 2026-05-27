@@ -63,7 +63,7 @@
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.4 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.9.4 | Classic | <http://danielian-refresh.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.4 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.1 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
+| ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.4 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Element Homes | wilde | <https://elementhms.com> | 6.9.1 | Classic | <https://elementhomes.gjstage.com> |  |  | | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.9.1 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
