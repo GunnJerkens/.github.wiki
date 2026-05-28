@@ -65,7 +65,7 @@
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.4 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.4 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Element Homes | wilde | <https://elementhms.com> | 6.9.4 | Classic | <https://elementhomes.gjstage.com> |  |  | | Uptime Robot | LE |
-| Ellis | hugo | <https://ellistracy.com> | 6.9.1 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
+| Ellis | hugo | <https://ellistracy.com> | 6.9.4 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.1 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.1 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.9.1 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
