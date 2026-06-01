@@ -90,7 +90,7 @@
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.4 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | The Resort | wilde | <https://theresortliving.com/> | 6.9.4 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.4 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
-| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.1 | Classic | <http://tracyhills.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
+| Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.4 | Classic | <http://tracyhills.gjstage.com> | | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Fire Ready | leonard | <https://tracyhillsfireready.com> | 6.9.1 | Classic | <http://tracyhillsfireready.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Street Fair | leonard | <https://tracyhillsstreetfair.com> | 6.9.4 | Classic | <http://tracyhillsstreetfair.gjstage.com> |  | Apr 2026 | HubSpot | Uptime Robot | LE |
 | Woodridge Capital | wilde | <https://woodridgecapital.com> | 6.9.4 | Classic |  |  |  |  | Uptime Robot | LE |
