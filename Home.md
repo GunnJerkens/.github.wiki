@@ -13,13 +13,12 @@
 | [calvino(.gitlab)](servers-calvino) | digital ocean | nyc2 | 162.243.2.131 | services | vps | [View](https://uptimerobot.com/dashboard.php#776005421) | 1/25/24 apt-get, gitlab ce 16.8.1 |
 | [capote(.gjforms.com)](servers-capote) | digital ocean | nyc1 | 174.138.124.53 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#776757499) | 11/4/19 apt-get, ubuntu 14.04, PHP 5.5.9 (updating to 7.2 will break [floorplans](https://floorplans.gunnjerkens.com)), mysql 5.6, phpMyAdmin 4.8.5 |
 | [hemingway](servers-hemingway) | digital ocean | sfo2 | 165.227.240.248 | staging | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776005420) | 7/22 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
-| [hugo](servers-hugo) | digital ocean | sfo1 | 138.68.200.241 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776005420) | 7/22 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
+| [hugo](servers-hugo) | digital ocean | sfo1 | 138.68.200.241 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776005420) | ubuntu 24.04, PHP 8.4.18, mysql 8.0 |
 | [king](servers-king) | digital ocean | nyc1 | 138.197.227.40 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#779761258) | 11/4/19 apt-get, ubuntu 14.04, PHP 5.5.9 (updating to 7.2 may break [jetstash](https://app.jetstash.com)), mysql 5.6, phpMyAdmin 4.8.5 |
-| [leonard](servers-leonard) | digital ocean | sfo1 | 45.55.108.107 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#793470498) | 1/13/23 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.2.0 |
-| [martin](servers-leonard) | digital ocean | sfo1 | 45.55.108.128 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#794223864) | 7/17/23 apt-get, ubuntu 20.04, PHP 8.1.2, mysql 8.0, phpMyAdmin 5.2.1 |
+| [leonard](servers-leonard) | digital ocean | sfo1 | 45.55.108.107 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#793470498) | ubuntu 24.04, PHP 8.4.18, mysql 8.0 |
+| [martin](servers-leonard) | digital ocean | sfo1 | 45.55.108.128 | production | vps / NGINX / APACHE | [View](https://uptimerobot.com/dashboard.php#794223864) | ubuntu 24.04, PHP 8.4.18, mysql 8.0 |
 | [murakami](servers-murakami) | digital ocean | sfo1 | 138.68.200.28 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776022708) | 7/22 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
-| [php7](servers-php7) | digital ocean | sfo1 | 45.55.112.60 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#776757501) | 7/17/23 apt-get, ubuntu 20.04, PHP 7.4.3, mysql 8.0, phpMyAdmin 5.1.1, wp-cli, composer, memcached |
-| [wilde](servers-wilde) | digital ocean | sfo1 | 45.55.111.174 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#777390793) | 12/7/20 apt-get, ubuntu 18.04, PHP 7.2, mysql 5.7, phpMyAdmin 4.8.5 |
+| [wilde](servers-wilde) | digital ocean | sfo1 | 45.55.111.174 | production | vps / APACHE | [View](https://uptimerobot.com/dashboard.php#777390793) | ubuntu 24.04, PHP 8.4.18, mysql 8.0 |
 
 ## services
 | Name | Server | Access | Documentation | Uptime | SSL |
