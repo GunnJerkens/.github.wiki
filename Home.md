@@ -100,16 +100,6 @@
 |------|--------|-----|--------------|---------|--------|---------|---------|-------|--------|
 | French Valley Airport Center | client | <https://frenchvalleyairportcenter.com> | Check Lastpass | <http://french.gjstage.com/> |  |  |  |  | Uptime Robot |
 
-## NPM Modules
-
-Reference: <https://www.npmjs.com/settings/gjdevteam/packages>
-| Name | Package | Used By |
-|------|---------|---------|
-| Novel Park Homefinder | @gjdevteam/novel-park-homefinder | Novel Park website |
-| Novel Park Areamap | @gjdevteam/novel-park-areamap | Novel Park website and touchscreen |
-| Novel Park Sitemap | @gjdevteam/novel-park-sitemap | Novel Park website and touchscreen |
-| Heritage Grove Sitemap | @gjdevteam/heritage-grove-sitemap | Heritage Grove website and touchscreen |
-
 ## misc
 | Name | Server | Description | Uptime |
 |------|--------|-------------|--------|
