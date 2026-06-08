@@ -28,10 +28,8 @@
 | Demo | hemingway | <http://demo.gunnjerkens.com/> | [Docs](http://git.gunnjerkens.com/demo/gj-demo) | Uptime Robot |  |
 | Floorplans | capote | <https://floorplans.gunnjerkens.com/> | [Docs](http://git.gunnjerkens.com/internal/floor-plans-service-zend/tree/master/docs) | Uptime Robot | LE |
 | GitLab | calvino | <https://git.gunnjerkens.com/> | [Docs](http://doc.gitlab.com/ce/) | Uptime Robot | LE |
-| Hack | hemingway | <http://hack.gunnjerkens.com/> |  | Uptime Robot |  |
 | Metadata | capote | <http://metadata.gunnjerkens.com/> | Metadata parser script. Work in progress... | Uptime Robot |  |
 | Plumage | capote | <https://plumage.gjtouchscreen.com/> | [Docs](https://github.com/GunnJerkens/plumage) | Uptime Robot | LE |
-| Sitemaps | murakami | <https://sitemaps.gjtouchscreen.com/> |  | Uptime Robot | CF |
 
 ## static
 | Name | Server | URL | Staging | Cookie | Privacy | Hubspot | Uptime | SSL |
