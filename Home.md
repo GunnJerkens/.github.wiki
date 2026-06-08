@@ -36,16 +36,13 @@
 ## static
 | Name | Server | URL | Staging | Cookie | Privacy | Hubspot | Uptime | SSL |
 |------|--------|-----|---------|--------|---------|---------|--------|-----|
-| Brookfield NorCal Referral | hugo | <https://brookfieldnorcalreferral.com/> | gitlab repo: brookfield-norcal-referral |  |  |  | Uptime Robot | LE |
 | Wagon Wheel | hugo | <https://liveatww.com/> |  |  |  |  | Uptime Robot | LE |
 
 ## touchscreens
 | Name | Server | URL | SSH | DB | Uptime | SSL |
 |------|--------|-----|-----|----|--------|-----|
 | Altair | murakami | <https://altair.gjtouchscreen.com/> | gjadmin@murakami | WP | Uptime Robot | CF |
-| Broadway Melrose | murakami | <https://broadway-melrose.gjtouchscreen.com/> | gjadmin@murakami |  | Uptime Robot | CF |
 | Heritage Grove | murakami | <https://heritagegrove.gjtouchscreen.com> | gjadmin@murakami | WP | Uptime Robot | CF |
-| Horizon Lakeside | murakami | <https://horizon-lakeside.gjtouchscreen.com/> | gjadmin@murakami |  | Uptime Robot | CF |
 | Magnolia | murakami | <https://magnolia.gjtouchscreen.com/> | gjadmin@murakami | WP – uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Uptime Robot | CF |
 | Rosewood | murakami | <https://rosewood.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | The Landing | murakami | <https://landing.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
