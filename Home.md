@@ -41,7 +41,7 @@
 |------|--------|-----|-----|----|--------|-----|
 | Altair | murakami | <https://altair.gjtouchscreen.com/> | gjadmin@murakami | WP | Uptime Robot | CF |
 | Heritage Grove | murakami | <https://heritagegrove.gjtouchscreen.com> | gjadmin@murakami | WP | Uptime Robot | CF |
-| Magnolia | murakami | <https://magnolia.gjtouchscreen.com/> | gjadmin@murakami | WP – uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Uptime Robot | CF |
+| Magnolia | murakami | <https://magnolia.gjtouchscreen.com/> | gjadmin@murakami | WP – uncomment max_input_vars and update to 10000 and update memory_limit to 2048M in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Uptime Robot | CF |
 | Rosewood | murakami | <https://rosewood.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | The Landing | murakami | <https://landing.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
 | The Landing Homefinder | murakami | <https://landing-homefinder.gjtouchscreen.com> | gjadmin@murakami |  | Uptime Robot | CF |
