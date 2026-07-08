@@ -55,6 +55,7 @@
 | Bedford | leonard | <https://livebedford.com> | 6.9.4 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.4 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.4 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
+| Concord Naval Weapons Station | wilde | <https://concordbpproject.com/> | 6.9.4 | Classic | <https://cnws.gjstage.com> |  | Jul 2026 | Mailgun | Uptime Robot | LE |
 | Danielian | wilde | <https://danielian.com> | 6.9.4 | Classic | <http://danielian-refresh.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | leonard | <https://deerlakeranchliving.com> | 6.9.4 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | martin | <https://eccohomesaz.com> | 6.9.4 | Classic | <https://ecco.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
