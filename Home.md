@@ -78,7 +78,7 @@
 | Ponderosa Homes | leonard | <https://www.ponderosahomes.com> | 6.9.4 | Classic | <http://ponderosa.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
 | Renaissance | martin | <https://renaissanceatrialto.com/> | 6.9.1 | Classic | <http://renaissance.gjstage.com>. |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | RiverSound | martin | <https://riversoundnapa.com> | 6.9.1 | Classic | <http://riversound.gjstage.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
-| Shady Trails | wilde | <https://shadytrails.com/> | 6.9.4 | Classic | <https://shadytrails.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| Shady Trails | wilde | <https://shadytrails.com/> | 6.9.5 | Classic | <https://shadytrails.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | Stratham Group | wilde | <https://strathamgroup.com> | 6.9.4 | Classic |  |  |  |  | Uptime Robot | LE |
 | Terramor | martin | <https://terramor.com> | 6.9.1 | Classic | <http://staging.terramor.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
 | The Altan | wilde | <https://thealtan.com/> | 6.9.5 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
