@@ -75,7 +75,7 @@
 | Norwalk Transit Village | wilde | <https://norwalktransitvillage.com> | 7.0.0 | Classic | <http://norwalktransitvillage.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.9.5 | Classic | <http://parkplace.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Playa Link | leonard | <https://playalink.playavista.com> | 6.9.4 | Classic | <http://playalink.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
-| Playa Vista | wilde | <https://playavista.com> | 6.9.4 | Classic | <http://playavista.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
+| Playa Vista | wilde | <https://playavista.com> | 6.9.5 | Classic | <http://playavista.gjstage.com> |  | Mar 2026 |  | Uptime Robot | LE |
 | Ponderosa Homes | leonard | <https://www.ponderosahomes.com> | 6.9.4 | Classic | <http://ponderosa.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
 | Renaissance | martin | <https://renaissanceatrialto.com/> | 6.9.1 | Classic | <http://renaissance.gjstage.com>. |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | RiverSound | martin | <https://riversoundnapa.com> | 6.9.1 | Classic | <http://riversound.gjstage.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
