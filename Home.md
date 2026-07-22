@@ -82,7 +82,7 @@
 | Stratham Group | wilde | <https://strathamgroup.com> | 6.9.4 | Classic |  |  |  |  | Uptime Robot | LE |
 | Terramor | martin | <https://terramor.com> | 6.9.1 | Classic | <http://staging.terramor.com> |  | Mar 2026 | HubSpot | Uptime Robot | LE |
 | The Altan | wilde | <https://thealtan.com/> | 6.9.4 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
-| The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.4 | Classic | <http://arboretum.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.5 | Classic | <http://arboretum.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Black Door | leonard | <https://www.theblkdoor.com/> | 6.9.4 | Classic |  |  | Mar 2026 |  | Uptime Robot | CF |
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.5 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | The Resort | wilde | <https://theresortliving.com/> | 6.9.5 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
