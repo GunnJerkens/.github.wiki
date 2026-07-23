@@ -63,7 +63,7 @@
 | Ellis | hugo | <https://ellistracy.com> | 6.9.5 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.4 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.5 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
-| Gateway Village | murakami | <https://gatewayvillageirvine.com> | 6.9.4 | N/A | <http://gateway-village.gjstage.com> |  | Jun 2026 | HubSpot | Uptime Robot | LE |
+| Gateway Village | murakami – WP on hugo | <https://gatewayvillageirvine.com> | 6.9.5 | N/A | <http://gateway-village.gjstage.com> |  | Jun 2026 | HubSpot | Uptime Robot | LE |
 | Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.9.4 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.9.5 | Classic | <http://harvest.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.5 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Mar 2026  | HubSpot | Uptime Robot | LE |
