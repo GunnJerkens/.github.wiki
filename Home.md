@@ -52,7 +52,7 @@
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 6.9.5 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
 | Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.5 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.5 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| Bedford | leonard | <https://livebedford.com> | 6.9.4 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
+| Bedford | leonard | <https://livebedford.com> | 6.9.5 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.5 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
 | Capstone Homes | martin | <https://capstonehomesaz.com> | 6.9.5 | Classic | <https://capstone.gjstage.com> |  | Mar 2026 | Lasso | Uptime Robot | LE |
 | Concord Naval Weapons Station | wilde | <https://concordbpproject.com/> | 6.9.5 | Classic | <https://cnws.gjstage.com> |  | Jul 2026 | Mailgun | Uptime Robot | LE |
@@ -64,7 +64,7 @@
 | Foremost | leonard | <https://foremostcompanies.com> | 6.9.5 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | martin | <https://francisranchdublin.com> | 6.9.5 | Classic | <http://francisranch.gjstage.com> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Gateway Village | murakami – WP on hugo | <https://gatewayvillageirvine.com> | 6.9.5 | N/A | <http://gateway-village.gjstage.com> |  | Jun 2026 | HubSpot | Uptime Robot | LE |
-| Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.9.4 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
+| Gunn Jerkens | leonard | <https://gunnjerkens.com> | 6.9.5 | Gutenberg | <http://staging.gunnjerkens.com> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Harvest at Limoneira | wilde | <https://harvestatlimoneira.com/> | 6.9.5 | Classic | <http://harvest.gjstage.com> |  | Feb 2026 | Marketo | Uptime Robot | LE |
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.5 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Mar 2026  | HubSpot | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.9.5 | Classic | <http://integral.gjstage.com> |  | Feb 2026 |  | Uptime Robot | LE |
