@@ -69,7 +69,7 @@
 | Heritage Grove | leonard | <https://heritagegrovefillmore.com/> | 6.9.5 | Classic | <http://heritage.gjstage.com> | uncomment max_input_vars and update to 10000 and update memory to 1024 in php.ini - /etc/php/8.1/apache2 AND /etc/php/8.1/fpm | Mar 2026  | HubSpot | Uptime Robot | LE |
 | Integral Communities | wilde | <https://integralcommunities.com/> *DNS Pending | 6.9.5 | Classic | <http://integral.gjstage.com> |  | Feb 2026 |  | Uptime Robot | LE |
 | LBSO | wilde | <https://longbeachsymphony.org> | 6.9.5 | Classic | <http://staging.longbeachsymphony.org> |  |  |  | Uptime Robot | LE |
-| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.9.4 | Classic | <http://liberty.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.9.5 | Classic | <http://liberty.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | Marina Station | martin | <https://livemarinastation.com/> | 6.9.4 | Classic | <http://marinastation.gjstage.com/> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
 | Mountain House | leonard | <https://mountainhouseliving.com> | 6.9.4 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Norwalk Transit Village | wilde | <https://norwalktransitvillage.com> | 7.0.2 | Classic | <http://norwalktransitvillage.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
