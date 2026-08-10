@@ -91,7 +91,7 @@
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.6 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
 | Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.5 | Classic | <http://tracyhills.gjstage.com> | | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Fire Ready | leonard | <https://tracyhillsfireready.com> | 6.9.5 | Classic | <http://tracyhillsfireready.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
-| Woodridge Capital | wilde | <https://woodridgecapital.com> | 6.9.5 | Classic |  |  |  |  | Uptime Robot | LE |
+| Woodridge Capital | wilde | <https://woodridgecapital.com> | 6.9.6 | Classic |  |  |  |  | Uptime Robot | LE |
 
 ## wordpress (client hosted)
 | Name | Server | URL | SSH \[port\] | Version | Staging | Cookie | Privacy | Hubspot | Notes | Uptime |
