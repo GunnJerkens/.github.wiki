@@ -86,7 +86,7 @@
 | The Altan | wilde | <https://thealtan.com/> | 6.9.5 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
 | The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.5 | Classic | <http://arboretum.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Black Door | leonard | <https://www.theblkdoor.com/> | 6.9.5 | Classic |  |  | Mar 2026 |  | Uptime Robot | CF |
-| The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.5 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
+| The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.6 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | The Resort | wilde | <https://theresortliving.com/> | 6.9.6 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.6 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
 | Tracy Hills | leonard | <https://tracyhillslife.com> | 6.9.5 | Classic | <http://tracyhills.gjstage.com> | | Feb 2026 | HubSpot | Uptime Robot | LE |
