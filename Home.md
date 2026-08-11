@@ -50,7 +50,7 @@
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 7.0.3 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
-| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.5 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
+| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.6 | Classic | <http://altair.gjstage.com> | 1/11/23 | Mar 2026 | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | leonard (don't manage domain) | <https://amorusoranchroseville.com> | 6.9.6 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Bedford | leonard | <https://livebedford.com> | 6.9.6 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Builders Alliance | leonard | <https://buildersalliancela.org> | 6.9.6 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
