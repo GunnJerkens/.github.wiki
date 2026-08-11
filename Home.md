@@ -72,7 +72,7 @@
 | Liberty at Lincoln | martin | <https://libertyatlincoln.com> | 6.9.6 | Classic | <http://liberty.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | Magnolia Touchscreen Data | hugo | | 6.9.6 | Classic | <http://magnolia-wp.gjstage.com/> |  |  | | Uptime Robot | LE |
 | Marina Station | martin | <https://livemarinastation.com/> | 6.9.6 | Classic | <http://marinastation.gjstage.com/> |  | Mar 2026 | Klaviyo | Uptime Robot | LE |
-| Mountain House | leonard | <https://mountainhouseliving.com> | 6.9.5 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
+| Mountain House | leonard | <https://mountainhouseliving.com> | 6.9.6 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Norwalk Transit Village | wilde | <https://norwalktransitvillage.com> | 7.0.3 | Classic | <http://norwalktransitvillage.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Park Place Ontario | wilde | <https://parkplaceontario.com> | 6.9.6 | Classic | <http://parkplace.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Playa Link | leonard | <https://playalink.playavista.com> | 6.9.5 | Classic | <http://playalink.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
