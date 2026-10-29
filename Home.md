@@ -75,17 +75,18 @@
 | Mountain House | cleavr | <https://mountainhouseliving.com> | 6.9.6 | Classic | <http://mountainhouseliving.gjstage.com/> |  | Feb 2026 | Klaviyo | Uptime Robot | LE |
 | Norwalk Transit Village | wilde | <https://norwalktransitvillage.com> | 7.0.3 | Classic | <http://norwalktransitvillage.gjstage.com/> |  |  | Marketo | Uptime Robot | LE |
 | Playa Link | cleavr | <https://playalink.playavista.com> | 6.9.6 | Classic | <http://playalink.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
-| Playa Vista | cleavr | <https://playavista.com> | 7.1.3 | Classic | <http://playavista.gjstage.com> |  |  |  | Uptime Robot | LE |
+| Playa Vista | cleavr | <https://playavista.com> | 7.1.4 | Classic | <https://playavista.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Ponderosa Homes | cleavr | <https://www.ponderosahomes.com> | 6.9.6 | Classic | <http://ponderosa.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
 | Renaissance | martin | <https://renaissanceatrialto.com/> | 6.9.6 | Classic | <http://renaissance.gjstage.com>. |  | Mar 2026 | Marketo | Uptime Robot | LE |
 | RiverSound | cleavr | <https://riversoundnapa.com> | 7.1.3 | Classic | <http://riversound.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
-| Stratham Group | wilde | <https://strathamgroup.com> | 6.9.6 | Classic |  |  |  |  | Uptime Robot | LE |
+| Strata Land Partners | cleavr | tbd | 7.1.4 | Classic | <https://strata.gjstage.com>. |  |  | | | LE |
+| Stratham Group | wilde | <https://strathamgroup.com> | 6.9.6 | Classic | <https://stratham.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Terramor | cleavr | <https://terramor.com> | 7.1.3 | Classic | <http://staging.terramor.com> |  |  | HubSpot | Uptime Robot | LE |
-| The Altan | wilde | <https://thealtan.com/> | 6.9.6 | Classic | <http://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
+| The Altan | wilde | <https://thealtan.com/> | 6.9.6 | Classic | <https://altan.gjstage.com> |  |  |  | Uptime Robot | LE |
 | The Arboretum | wilde | <https://thearboretumliving.com/> | 6.9.6 | Classic | <http://arboretum.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Black Door | cleavr | <https://www.theblkdoor.com/> | 6.9.6 | Classic |  |  | Mar 2026 |  | Uptime Robot | CF |
 | The Preserve at Chino | wilde | <https://thepreserveatchino.com/> | 6.9.6 | Classic | <http://preserve.gjstage.com> |  | Mar 2026 | Marketo | Uptime Robot | LE |
-| The Resort | wilde | <https://theresortliving.com/> | 6.9.6 | Classic | <http://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
+| The Resort | cleavr | <https://theresortliving.com/> | 7.1.3 | Classic | <https://resort.gjstage.com> |  |  | Marketo | Uptime Robot | LE |
 | The Resort at Ontario Ranch | wilde | <https://theresortatontarioranch.com/> | 6.9.6 | Classic | <https://resortontario.gjstage.com> |  |  Mar 2026 | Marketo | Uptime Robot | LE |
 | Tracy Hills | cleavr | <https://tracyhillslife.com> | 6.9.6 | Classic | <http://tracyhills.gjstage.com> | | Feb 2026 | HubSpot | Uptime Robot | LE |
 | Tracy Hills Fire Ready | cleavr | <https://tracyhillsfireready.com> | 6.9.6 | Classic | <http://tracyhillsfireready.gjstage.com> | 1/11/23 | Feb 2026 | HubSpot | Uptime Robot | LE |
