@@ -50,7 +50,7 @@
 | Name | Server | URL | Version | WP 5 Editor | Staging | PWD Rotate | NPM Updates | CRM | Uptime | SSL |
 |------|--------|-----|---------|-------------|---------|--------|---------|---------|--------|-----|
 | Active West Builders | wilde | <https://www.activewestbuilders.com> | 7.0.3 | Classic | <http://active.gjstage.com> | 1/11/23 |  | GJ Forms | Uptime Robot | LE |
-| Altair | martin (don't manage domain) | <https://altairtemecula.com> | 6.9.6 | Classic | <http://altair.gjstage.com> | | Mar 2026 | HubSpot | Uptime Robot | LE |
+| Altair | cleavr (don't manage domain) | <https://altairtemecula.com> | 7.1.4 | Classic | <http://altair.gjstage.com> | | | HubSpot | Uptime Robot | LE |
 | Amoruso Ranch | cleavr | <https://amorusoranchroseville.com> | 7.1.3 | Classic | <http://amoruso.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | Bedford | cleavr | <https://livebedford.com> | 6.9.6 | Classic | <http://bedford.gjstage.com> | | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Builders Alliance | cleavr | <https://buildersalliancela.org> | 6.9.6 | Classic | <http://buildersalliance.gjstage.com> |  |  | Constant Contact | Uptime Robot | LE |
@@ -59,7 +59,7 @@
 | Danielian | wilde | <https://danielian.com> | 7.0.3 | Classic | <http://danielian-refresh.gjstage.com> |  |  | WordPress | Uptime Robot | LE |
 | Deerlake Ranch Living | cleavr | <https://deerlakeranchliving.com> | 6.9.6 | Classic | <http://deerlakeranchliving.gjstage.com> |  |  | HubSpot | Uptime Robot | LE |
 | ECCO Homes | cleavr | <https://eccohomesaz.com> | 7.1.3 | Classic | <https://ecco.gjstage.com> |  |  | Lasso | Uptime Robot | LE |
-| Element Homes | cleavr | <https://elementhms.com> | 7.1.3 | Classic | <https://elementhomes.gjstage.com> |  |  | | Uptime Robot | LE |
+| Element Homes | cleavr | <https://elementhms.com> | 7.1.4 | Classic | <https://elementhomes.gjstage.com> |  |  | | Uptime Robot | LE |
 | Ellis | hugo | <https://ellistracy.com> | 6.9.6 | Classic | <http://ellis.gjstage.com> |  | Dec 2025 | HubSpot | Uptime Robot | LE |
 | Foremost | cleavr | <https://foremostcompanies.com> | 6.9.6 | Classic | <http://foremost.gjstage.com> |  |  |  | Uptime Robot | LE |
 | Francis Ranch | cleavr | <https://francisranchdublin.com> | 7.1.3 | Classic | <http://francisranch.gjstage.com> |  |  | Klaviyo | Uptime Robot | LE |
